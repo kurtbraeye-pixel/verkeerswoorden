@@ -3,15 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Oefen verkeerswoorden uit les 1 tot en met 10, sleutelwoorden en verkeersborden.">
-<title>Verkeerswoorden oefenen</title>
-<link rel="stylesheet" href="stijl.css">
-<script defer src="woorden.js"></script>
-<script defer src="oefenen.js"></script>
+<meta name="description" content="Alles voor de cursisten: moeilijke woorden, huiswerk, extra oefenen en filmpjes per les.">
+<title>Mijn lessen</title>
+<link rel="icon" type="image/png" sizes="32x32" href="site/favicon-32.png">
+<link rel="apple-touch-icon" href="site/favicon-180.png">
+<link rel="stylesheet" href="site/site.css">
+<script defer src="lessen.js"></script>
+<script defer src="site/site.js"></script>
 </head>
 <body>
-<header><div class="bar"><button id="home" class="brand"><span class="logo" aria-hidden="true">↗</span> Verkeerswoorden</button><div class="bar-actions"><button id="review" class="review">Te herhalen <span id="count">0</span></button><button id="reset-review" class="reset" title="Lijst Te herhalen leegmaken" aria-label="Lijst Te herhalen leegmaken">↺</button></div></div></header>
-<main id="view"></main>
-<footer>Verkeerswoorden oefenen</footer>
+<header class="banner">
+  <div class="banner-in">
+    <img class="ligo" src="site/ligo-logo.png" alt="Ligo – Centra voor Basiseducatie" width="310" height="163">
+    <img class="gezicht" src="site/favicon-180.png" alt="" width="180" height="180">
+  </div>
+</header>
+<main>
+  <h1>Kies je les</h1>
+  <div id="lessen"></div>
+</main>
+<footer>Ligo – Centra voor Basiseducatie</footer>
 </body>
 </html>
